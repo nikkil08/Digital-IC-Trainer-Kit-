@@ -29,9 +29,4 @@ I originally developed this project to test my end-semester engineering project.
 | `Pin 4`     | Output Reader  | IC Pin Z           |
 | `Pin 5`     | Clock Output   | Circuit Clock Line |
 
-*(Note: Add a link to your circuit diagram or Fritzing sketch here: [Link to Schematic])*
 
-## 🚀 Installation & Usage
-1. Clone this repository to your local machine.
-   ```bash
-   git clone [https://github.com/yourusername/arduino-ic-trainer.git](https://github.com/yourusername/arduino-ic-trainer.git)
